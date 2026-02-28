@@ -1,0 +1,321 @@
+// print hello world to the console
+console.log("Hello world")
+
+
+// JavaScript Data Types
+let numb=10
+numb=20
+float1=27.3
+string1="yhf^12345"
+console.log(numb,"\t\t\t",float1,"\n",string1)
+
+// 1. Number: Represents both integer and floating-point numbers
+const integerNumber = 42;
+const floatNumber = 3.14;
+console.log(integerNumber)
+console.log(typeof(integerNumber))
+// 2. BigInt: Represents whole numbers larger than 2^53 - 1
+const bigIntNumber = 1234567890123456789012345678901234567890n;
+
+// 3. String: Represents textual data
+const singleQuoteString = 'bhuvanesh';
+const doubleQuoteString = "Hello, World!";
+const templateString = `my name is  ${singleQuoteString}`;
+console.log(templateString)
+// 4. Boolean: Represents logical entities (true or false)
+const isJavaScriptFun = true;
+const isRaining = false;
+
+// 5. Undefined: A variable declared but not assigned a value
+let uninitializedVariable;
+
+// 6. Null: Represents an explicitly empty or unknown value
+const emptyValue = null;
+
+// 7. Symbol: Unique and immutable values, often used as object keys
+const uniqueSymbol = Symbol("unique");
+
+// 8. Object: Collection of key-value pairs or complex entities
+const person1 = {
+    name: "Alice",
+    age: 25,
+   
+};
+
+// 9. Array: Ordered collection of values, which can hold any data type
+const arrayOfNumbers = [1, 2, 3, 4, 5];
+const mixedArray = [42, "Hello", true, { key: "value" }];
+
+
+
+
+// Testing Outputs
+console.log(integerNumber, floatNumber);
+console.log("BigInt:", bigIntNumber);
+console.log("String:", singleQuoteString, doubleQuoteString, templateString);
+console.log("Boolean:", isJavaScriptFun, isRaining);
+console.log("Undefined:", uninitializedVariable);
+console.log("Null:", emptyValue);
+console.log("Symbol:", uniqueSymbol);
+console.log("Object:", person1);
+console.log("Array:", arrayOfNumbers, mixedArray);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* 
+
+// JavaScript Variable Declarations
+
+// 1. Using `const`
+// `const` declares a constant variable, which cannot be reassigned.
+// Block-scoped, meaning it only exists within the block it was declared in.
+const constantVariable = "I am constant";
+// constantVariable = "New value"; // Error: Assignment to constant variable
+
+// 2. Using `let`
+// `let` allows reassigning the variable but is also block-scoped.
+let blockScopedVariable = "I am block-scoped with let";
+blockScopedVariable = "I can be reassigned";
+
+// Block scope example with `let`
+if (true) {
+    let insideBlock = "I only exist inside this block";
+    console.log("Inside block:", insideBlock);
+}
+// console.log(insideBlock); // Error: insideBlock is not defined outside the block
+
+// 3. Using `var`
+// `var` declares a variable that is function-scoped (or globally scoped if declared outside a function).
+var functionScopedVariable = "I am function-scoped with var";
+functionScopedVariable = "I can also be reassigned";
+
+// Function scope example with `var`
+function testVarScope() {
+    var insideFunction = "I only exist inside this function";
+    console.log("Inside function:", insideFunction);
+}
+testVarScope();
+// console.log(insideFunction); // Error: insideFunction is not defined outside the function
+
+// 4. Hoisting behavior
+// `var` variables are hoisted to the top of their scope, while `let` and `const` are not.
+console.log("Hoisted varVariable:", varVariable); // undefined due to hoisting
+var varVariable = "I am hoisted";
+
+// console.log("Hoisted letVariable:", letVariable); // Error: Cannot access before initialization
+let letVariable = "I am not hoisted with let";
+
+// console.log("Hoisted constVariable:", constVariable); // Error: Cannot access before initialization
+const constVariable = "I am not hoisted with const";
+
+// 5. Mutable and Immutable Variables
+const person = { name: "Alice", age: 30 }; // Constant reference, but properties can be modified
+person.age = 31; // Allowed: changing a property of an object declared with const
+// person = { name: "Bob", age: 25 }; // Error: Assignment to constant variable
+
+let counter = 0; // Mutable variable
+counter += 1; // Incrementing is allowed with let
+
+// Testing Outputs
+console.log("Constant (const):", constantVariable);
+console.log("Block Scoped (let):", blockScopedVariable);
+console.log("Function Scoped (var):", functionScopedVariable);
+console.log("Person Object (const with mutable properties):", person);
+console.log("Counter (let):", counter);                                                                               
+  */
+
+  ----------------------------------------------------------------------------------------------
+  // JavaScript Expressions and Operators
+
+console.log("== JavaScript Expressions and Operators ==");
+
+// 3. Arithmetic Operators
+// let a = 10, b = 3;
+// console.log("Addition (+):", a + b);
+// console.log("Subtraction (-):", a - b);
+// console.log("Multiplication (*):", a * b);
+// console.log("Division (/):", a / b);
+// console.log("Remainder (%):", a % b);
+// console.log("Exponentiation (**):", a ** b);
+
+// // 1. Assignment Operators
+let x = 10;
+console.log("Assignment (=):", x);
+x += 5; // x = x + 5
+console.log("Addition assignment (+=):", x);
+x -= 5; // x = x - 5
+console.log("Subtraction assignment (-=):", x);
+x *= 2; // x = x * 2
+console.log("Multiplication assignment (*=):", x);
+x /= 4; // x = x / 4
+console.log("Division assignment (/=):", x);
+x %= 3; // x = x % 3
+console.log("Remainder assignment (%=):", x);
+x **= 2; // x = x ** 2
+console.log("Exponentiation assignment (**=):", x);
+
+// // 2. Comparison Operators
+console.log("Equal (==):", 5 == "5");
+console.log("Strict equal (===):", 5 === "5");
+console.log("Not equal (!=):", 5 != "5");
+console.log("Strict not equal (!==):", 5 !== "5");
+console.log("Greater than (>):", 10 > 5);
+console.log("Less than (<):", 10 < 5);
+console.log("Greater than or equal (>=):", 5 >= 5);
+console.log("Less than or equal (<=):", 10 <= 5);
+
+
+
+// 4. Bitwise Operators
+console.log("Bitwise AND (&):", 5 & 1);
+console.log("Bitwise OR (|):", 5 | 1);
+console.log("Bitwise XOR (^):", 5 ^ 1);
+console.log("Bitwise NOT (~):", ~5);
+console.log("Left Shift (<<):", 4 << 3);
+console.log("Right Shift (>>):", 5 >> 1);
+
+ 
+// 5. Logical Operators
+let isTrue = true, isFalse = false;
+console.log("Logical AND (&&):", isTrue && isFalse);
+console.log("Logical OR (||):", isTrue || isFalse);
+console.log("Logical NOT (!):", !isTrue);
+
+ //6. BigInt Operators
+let bigA = 100n, bigB = 50n;
+console.log("BigInt Addition (+):", bigA + bigB);
+console.log("BigInt Subtraction (-):", bigA - bigB);
+console.log("BigInt Multiplication (*):", bigA * bigB);
+console.log("BigInt Division (/):", bigA / bigB);
+console.log("BigInt Remainder (%):", bigA % bigB);
+
+// 7. String Operators
+let str1 = "Hello", str2 = "World";
+console.log("String Concatenation (+):", str1 + " " + str2);
+
+// 8. Ternary Operator
+let age = 21;
+console.log("Ternary Operator:", age >= 18 ? "Adult" : "Minor");
+
+// 9. Relational Operators
+let arr = [1, 2, 3];
+console.log("in operator:", "length" in arr); // checks if 'length' property exists in arr
+console.log("instanceof operator:", arr instanceof Array); // checks if arr is an instance of Array
+
+console.log("== End of JavaScript Operators ==");
+
+ 
+
+
+------------------------------------------------------------------------------------------------
+// JavaScript Control Flow Statements
+
+console.log("== JavaScript Control Flow Statements ==");
+
+// 1. JS if Statement
+// The `if` statement executes code only if a condition is true.
+let age = 20;
+if (age >= 18) {
+    console.log("if statement: You are an adult.");
+} 
+// 2. JS if...else Statement
+// The `if...else` statement executes one block if the condition is true and another if it is false.
+let isRaining = false;                               
+if (isRaining) {
+    console.log("if...else statement: Take an umbrella.");
+} else {
+    console.log("if...else statement: Enjoy the sunny day.");
+}
+
+// 3. JS if...else if Statement
+// The `if...else if` statement checks multiple conditions in sequence.
+let score = 85;
+if (score >= 90) {
+    console.log("if...else if statement: Grade A");
+} else if (score >= 80) {
+    console.log("if...else if statement: Grade B");
+} else if (score >= 70) {
+    console.log("if...else if statement: Grade C");
+} else {
+    console.log("if...else if statement: Fail");
+}
+
+// 4. JS Nested if Statement
+// An `if` statement inside another `if` is called a nested `if`.
+let age2 = 25;
+let hasID =true;
+if (age2 >= 18) {
+    if (hasID) {
+        console.log("Nested if statement: You can enter the club.");
+    } else {
+        console.log("Nested if statement: Please show your ID.");
+    }
+} else {
+    console.log("Nested if statement: You are too young to enter.");
+}
+
+// 5. JS switch Statement
+// The `switch` statement allows you to execute different code blocks based on different values of a variable.
+let day = 1;
+switch (day) {
+    case 1:
+        console.log("switch statement: Monday");
+        break;
+    case 2:
+        console.log("switch statement: Tuesday");
+        break;
+    case 3:
+        console.log("switch statement: Wednesday");
+        break;
+    case 4:
+        console.log("switch statement: Thursday");
+        break;
+    case 5:
+        console.log("switch statement: Friday");
+        break;
+    case 6:
+        console.log("switch statement: Saturday");
+        break;
+    case 7:
+        console.log("switch statement: Sunday");
+        break;
+    default:
+        console.log("switch statement: Invalid day");
+}
+
+// 6. JS try...catch Statement
+// The `try...catch` statement handles errors. Code in the `try` block runs, and if an error occurs, it jumps to the `catch` block.
+try {
+    let result = 10 / 0; // Division by zero example
+    if (!isFinite(result)) throw "Cannot divide by zero!";
+    console.log("try...catch statement: Result is", result);
+} catch (error) {
+    console.log("try...catch statement: Error -", error);
+}
+
+console.log("== End of JavaScript Control Flow Statements ==");
